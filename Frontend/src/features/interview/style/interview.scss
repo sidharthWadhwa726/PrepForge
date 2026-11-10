@@ -1,3 +1,5 @@
+@use "sass:color";
+
 // ── Shared Variables (mirrors home.scss theme) ────────────────────────────────
 $bg-page: #0b0d14;
 $bg-card: #12141f;
@@ -173,7 +175,7 @@ $severity-low: #3fb950;
     transition: border-color 0.2s;
 
     &:hover {
-        border-color: lighten($border-color, 8%);
+        border-color: color.adjust($border-color, $lightness: 8%, $space: hsl);
     }
 
     &__header {
@@ -235,7 +237,7 @@ $severity-low: #3fb950;
         p {
             margin: 0;
             font-size: 0.835rem;
-            color: lighten($text-muted, 15%);
+            color: color.adjust($text-muted, $lightness: 15%, $space: hsl);
             line-height: 1.6;
         }
     }
@@ -339,7 +341,7 @@ $severity-low: #3fb950;
             align-items: flex-start;
             gap: 0.5rem;
             font-size: 0.845rem;
-            color: lighten($text-muted, 12%);
+            color: color.adjust($text-muted, $lightness: 12%, $space: hsl);
             line-height: 1.5;
         }
     }
